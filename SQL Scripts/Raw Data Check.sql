@@ -1,0 +1,1 @@
+SELECT * FROM customer_default.`default of credit card client`;
